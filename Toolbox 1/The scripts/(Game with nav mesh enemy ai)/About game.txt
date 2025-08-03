@@ -1,0 +1,1 @@
+This game is basic, however it uses Nav mesh agent(for enemy) and nav mesh surface(wherever the enemy is supposed to go)+It has auto rotation of the pickup object.

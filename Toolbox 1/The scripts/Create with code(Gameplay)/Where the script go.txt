@@ -1,0 +1,5 @@
+We have the "move forward script" for the animals and the food. We have rotated both the objects by 180 degree so even for both positive value, it is moving forward in respect to itself. We have also added "out of bound script" for the food and animals so that they get destroyed
+also the animal gets destroyed when hit with a pizza, we have added the "CollisionDetectionScript" to it.
+the invisible game object as the spawnmangaer spawns stuff with the "spawn manager script" attached to it.
+Player Controller is added to player, it uses space to instantiate the food object, which does its logic(food has the move forward script)
+while we also have put constraints on the player controller, so that if x position is more than its set range, it transforms such that it only stays at the range and not move forward.

@@ -1,0 +1,5 @@
+This game uses the repeat background method and also instantiate menthod is used alot
+the game has 1 script which moves the obstcles to the left "MoveLeft script"
+abd 1 script which moves makes the player jump, it also consists of the animation, game over and death animation with effects "Player Controller script"
+"Repeat background script" repeats background.
+"Spawn manager script" tho not random in spawn position, does spawn at intervals
